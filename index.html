@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>在线图片压缩与尺寸调整，JPG、PNG、WebP 互转｜轻图工坊</title>
+<meta name="description" content="选择一张照片，输入目标宽度即可等比缩放，拖动质量滑块还能对比原图和导出体积。支持 JPG、PNG、WebP 静态图片互转，文件在浏览器本地处理。">
+<link rel="canonical" href="https://lumingyu286-ux.github.io/tiny-studio-dec26/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:locale" content="zh_CN"><meta property="og:type" content="website">
+<meta property="og:site_name" content="轻图工坊"><meta property="og:title" content="在线图片压缩与尺寸调整，JPG、PNG、WebP 互转｜轻图工坊">
+<meta property="og:description" content="选择一张照片，输入目标宽度即可等比缩放，拖动质量滑块还能对比原图和导出体积。支持 JPG、PNG、WebP 静态图片互转，文件在浏览器本地处理。"><meta property="og:url" content="https://lumingyu286-ux.github.io/tiny-studio-dec26/">
+<meta property="og:image" content="https://lumingyu286-ux.github.io/tiny-studio-dec26/hero.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="在线图片压缩与尺寸调整，JPG、PNG、WebP 互转｜轻图工坊">
+<meta name="twitter:description" content="选择一张照片，输入目标宽度即可等比缩放，拖动质量滑块还能对比原图和导出体积。支持 JPG、PNG、WebP 静态图片互转，文件在浏览器本地处理。"><meta name="twitter:image" content="https://lumingyu286-ux.github.io/tiny-studio-dec26/hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"轻图工坊","alternateName":"图片压缩与缩放","description":"选择一张照片，输入目标宽度即可等比缩放，拖动质量滑块还能对比原图和导出体积。支持 JPG、PNG、WebP 静态图片互转，文件在浏览器本地处理。","url":"https://lumingyu286-ux.github.io/tiny-studio-dec26/","image":"https://lumingyu286-ux.github.io/tiny-studio-dec26/hero.jpg","inLanguage":"zh-CN","applicationCategory":"MultimediaApplication","operatingSystem":"Any","browserRequirements":"JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 "Microsoft YaHei","PingFang SC",sans-serif}h1,h2,p,figure{margin:0}button,select,input,textarea{font:inherit;color:inherit;min-width:0}button,select{cursor:pointer}button{background:none;border:0;padding:0;font-weight:bold;touch-action:manipulation}button:not(:disabled):active{transform:translateY(1px)}button:disabled{cursor:default;opacity:.5}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible{outline:3px solid #e68542;outline-offset:3px}svg{display:block;flex:none}img{display:block;object-fit:cover;width:100%;height:auto}header,footer,.flex,header b{display:flex;align-items:center;justify-content:space-between;gap:12px}header b{font-size:22px;gap:9px;letter-spacing:-.04em}header,main,footer{width:min(92%,1110px);margin:auto}header{min-height:74px}header>span{font-size:14px}footer{margin-top:26px;border-top:1px solid var(--rule);padding:17px 0 28px;gap:10px;font-size:14px}footer a{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:9px 17px;border:1px solid;border-radius:30px;color:var(--accent);font-weight:bold}footer a span{font:700 12px/1.4 Arial;border:1px solid;border-radius:5px;padding:1px 4px}[hidden]{display:none!important}@media(max-width:600px){header{min-height:62px}header b{font-size:18px;gap:6px}header>span,footer{font-size:12px}footer a{font-size:14px;padding:8px 12px}footer{margin-top:19px}}
+body{--accent:#254dce;--rule:#ced8e8;background:#edf2fa;color:#15274d}header b{color:var(--accent)}header span{color:#395478}.intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px 0 27px}h1{font-size:clamp(30px,4vw,50px);line-height:1.3;letter-spacing:-.05em}.intro p{color:#496080;margin-top:7px}.primary{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;background:var(--accent);color:white;white-space:nowrap}.primary:hover{background:#163aaa}.desk{display:grid;grid-template-columns:1.7fr 1fr;gap:26px;align-items:start}.frame{position:relative;overflow:hidden;border-radius:17px;background:repeating-conic-gradient(#dce4f2 0 25%,#fff 0 50%) 0 0/26px 26px}.frame img{aspect-ratio:3/2;object-fit:contain}.frame.drag{outline:4px dashed var(--accent)}.frame button{position:absolute;top:16px;left:16px;font-size:14px;background:#0b183cdb;color:white;border:1px solid #fff6;padding:9px 14px;border-radius:24px}.info{font-size:14px;margin-top:13px;flex-wrap:wrap}#name{overflow-wrap:anywhere;min-width:0}#original{color:#4c6183}aside{background:white;border-radius:17px;padding:24px}aside h2{font-size:20px}#reset{font-size:14px;color:var(--accent)}.line{margin:19px 0 9px;font-size:15px;font-weight:600}.formats{display:flex;background:#edf2fa;padding:4px;border-radius:10px}.formats button{flex:1;font-size:14px;padding:8px 3px}.formats button[aria-pressed=true]{color:var(--accent);background:white;box-shadow:0 1px 5px #1026621c;border-radius:7px}.dim{display:flex;gap:12px;align-items:center}.dim input{width:45%;padding:10px;border:1px solid #b8c6de;border-radius:8px;font-variant-numeric:tabular-nums}.dim input[readonly]{background:#f4f7fc}.dim span{color:#647592}input[type=range]{width:100%;margin:0;accent-color:var(--accent)}.result{border-top:1px solid var(--rule);margin:20px 0 16px;padding-top:15px}#bytes{font-size:25px;letter-spacing:-.04em}#delta{color:#086954;font-weight:bold;font-size:14px}#save{width:100%}#notice{color:#425878;font-size:13px;margin-top:10px}#notice.warn{color:#a32525}#sample{font-size:14px;text-decoration:underline;color:var(--accent)}
+@media(max-width:910px){.desk{grid-template-columns:1.35fr 1fr;gap:18px}aside{padding:18px}.intro{margin:10px 0 20px}}@media(max-width:740px){main{max-width:510px}.intro{display:block}.intro p{font-size:14px}.intro button{width:100%;margin-top:14px;padding:11px}.desk{display:block}.info{margin:10px 0 16px;gap:5px 10px;font-size:13px}.line{margin-top:14px}.result{margin-top:12px}.frame button{top:10px;left:10px}aside h2{font-size:19px}}.guide{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin-top:30px;border-top:1px solid var(--rule);padding:22px 0 0}.guide h2{font-size:17px;line-height:1.5;font-weight:700}.guide p{font-size:14px;line-height:1.85;margin-top:7px;color:#405477}@media(max-width:740px){.guide{grid-template-columns:1fr;gap:16px;margin-top:21px;padding-top:17px}.guide h2{font-size:16px}}</style></head><body><header><b><svg viewBox="0 0 36 36" width="34" height="34"><rect x="1" y="1" width="34" height="34" rx="9" fill="#2852de"/><circle cx="23" cy="11" r="4" fill="#ffb464"/><path d="M5 27 14 13 21 22 25 18 31 27Z" fill="white"/></svg>轻图工坊</b><span>本机处理 · 不上传图片</span></header>
+<main><div class="intro"><div><h1>图片压缩与缩放</h1><p>选择一张图片或拖入预览区，调整尺寸后下载。</p></div><input hidden id="file" type="file" accept="image/jpeg,image/png,image/webp"><button class="primary" id="pick"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="2"><path d="M10 14V2M4 8l6-6 6 6M2 13v5h16v-5"/></svg>选择图片</button></div>
+<div class="desk"><figure><div class="frame" id="frame"><img width="1200" height="800" fetchpriority="high" id="photo" alt="用于压缩和缩放对比的海岸公路示例照片" src="hero.jpg"><button id="compare" disabled>查看原图</button></div><figcaption class="flex info"><b id="name">海岸公路 · 示例图</b><span id="original"></span><button id="sample" hidden>使用示例</button></figcaption></figure>
+<aside><div class="flex"><h2>导出设置</h2><button id="reset">重置</button></div>
+<div class="line">输出格式</div><div class="formats" role="group" aria-label="输出格式"><button id="jpeg">JPG</button><button id="webp">WebP</button><button id="png">PNG</button></div>
+<div class="line flex"><label for="width">宽 × 高（像素）</label><span>等比缩放</span></div><div class="dim"><input id="width" type="number" min="1" required><span>×</span><input id="height" aria-label="高度" readonly></div>
+<div id="qualityBox"><div class="line flex"><label for="quality">图片质量</label><output id="q">70%</output></div><input id="quality" type="range" min="10" max="100" value="70"></div>
+<div class="result flex" aria-live="polite"><b id="bytes">处理中</b><span id="delta"></span></div><button id="save" class="primary" disabled>下载图片 ↓</button><p id="notice" role="status"></p></aside></div><section class="guide" aria-label="使用说明"><div><h2>图片压缩怎么选格式？</h2><p>照片可以先试 JPG 或 WebP，再调低质量，对比画面和文件大小。需要保留透明背景时选 PNG 或 WebP。</p></div><div><h2>怎样把图片改成 800 像素宽？</h2><p>选择原图，在宽度栏输入 800，高度会按比例更新。例如 1200 × 800 的照片会变为 800 × 533。工具只缩小，不放大。</p></div></section></main>
+<footer><span>更多导航 · 仅限成年人</span><a href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer" aria-label="成人百科 18+，在新标签页打开">成人百科 <span>18+</span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a></footer>
+<script>
+const $=id=>document.getElementById(id);
+let source,blobSize,originalURL,resultURL,format='jpeg',version=0,job=0,timer,showOriginal=false;
+const photo=$('photo'),width=$('width'),quality=$('quality'),fmt=b=>b>=1048576?(b/1048576).toFixed(2)+' MB':(b/1024).toFixed(1)+' KB';
+function note(msg,warn=false){$('notice').textContent=msg;$('notice').classList.toggle('warn',warn)}
+function updatePreview(){photo.src=showOriginal?originalURL:resultURL;$('compare').textContent=showOriginal?'查看压缩图':'查看原图'}
+function render(){
+ if(!source)return;const v=++version;clearTimeout(timer);$('save').disabled=$('compare').disabled=true;$('bytes').textContent='处理中';$('delta').textContent='';
+ $('q').value=quality.value+'%';$('qualityBox').hidden=format==='png';
+ for(const key of ['jpeg','webp','png'])$(key).setAttribute('aria-pressed',key===format);
+ if(!width.validity.valid){$('bytes').textContent='—';$('height').value='';note('请输入 1 到 '+width.max+' 之间的整数宽度。',true);return}
+ const w=width.valueAsNumber,h=Math.max(1,Math.round(w*source.naturalHeight/source.naturalWidth));$('height').value=h;
+ timer=setTimeout(()=>{
+ const c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d');
+ if(format==='jpeg'){ctx.fillStyle='white';ctx.fillRect(0,0,w,h)}
+ ctx.imageSmoothingQuality='high';ctx.drawImage(source,0,0,w,h);
+ try{c.toBlob(blob=>{
+ if(v!==version)return;
+ if(!blob||blob.type!=='image/'+format){$('bytes').textContent='—';note('未能导出，请改用 JPG 或缩小尺寸。',true);return}
+ if(resultURL)URL.revokeObjectURL(resultURL);resultURL=URL.createObjectURL(blob);showOriginal=false;updatePreview();
+ $('save').disabled=$('compare').disabled=false;$('bytes').textContent=fmt(blob.size);const change=(1-blob.size/blobSize)*100;$('delta').textContent=(change>=0?'减小 ':'增大 ')+Math.abs(change).toFixed(1)+'%';
+ note(format==='jpeg'?'透明区域将以白色填充。':format==='png'?'PNG 使用无损编码，文件可能变大。':'WebP 支持透明背景。')
+ },'image/'+format,+quality.value/100)}catch{$('bytes').textContent='—';note('无法导出该图片，请重新选图。',true)}
+ },80)
+}
+function reset(){if(!source)return;format='jpeg';width.value=width.max;quality.value=70;render()}
+async function loadPhoto(file){
+ const id=++job;let url;
+ try{if(!file){let r=await fetch('hero.jpg');if(!r.ok)throw Error();file=await r.blob()}
+ if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error();
+ url=URL.createObjectURL(file);const img=new Image();img.src=url;await img.decode();
+ if(id!==job){URL.revokeObjectURL(url);return}
+ if(originalURL)URL.revokeObjectURL(originalURL);source=img;originalURL=url;blobSize=file.size;
+ $('sample').hidden=!file.name;$('name').textContent=file.name||'海岸公路 · 示例图';photo.alt=file.name?'所选图片的导出预览':'海岸公路示例照片';
+ $('original').textContent=img.width+' × '+img.height+' · '+fmt(file.size);
+ width.max=Math.max(1,Math.floor(img.width*Math.min(1,8192/Math.max(img.width,img.height),Math.sqrt(16000000/(img.width*img.height)))));
+ reset()
+ }catch{if(url)URL.revokeObjectURL(url);if(id===job){if(!source)$('bytes').textContent='—';note('请选用能正常打开的 JPG、PNG 或 WebP 静态图片。',true)}}
+}
+$('pick').onclick=()=>$('file').click();$('file').onchange=e=>{if(e.target.files[0])loadPhoto(e.target.files[0]);e.target.value=''};
+for(let ev of ['dragover','dragleave','drop'])$('frame').addEventListener(ev,e=>{e.preventDefault();$('frame').classList.toggle('drag',ev==='dragover');if(ev==='drop'&&e.dataTransfer.files.length)loadPhoto(e.dataTransfer.files[0])});
+$('sample').onclick=()=>loadPhoto();$('reset').onclick=reset;width.oninput=quality.oninput=render;
+for(let key of ['jpeg','webp','png'])$(key).onclick=()=>{format=key;render()};
+$('compare').onclick=()=>{showOriginal=!showOriginal;updatePreview()};
+$('save').onclick=()=>{const a=document.createElement('a');a.href=resultURL;a.download='轻图-'+width.value+'px.'+(format==='jpeg'?'jpg':format);a.click()};
+loadPhoto();
+</script></body></html>
